@@ -1,0 +1,238 @@
+
+Day 2
+
+1. if
+import java.util.*;
+class Main {
+    public static void main(String[] args) {
+      Scanner sc= new Scanner(System.in);
+        int a=sc. nextInt();
+        if(a%3==0){
+            System.out.println("Hii");
+        }
+        if(a%5==0){
+                        System.out.println("Hello");
+        }
+    }
+}
+output:
+15
+hii
+hello
+
+2.if..else (odd or even without using %)
+import java.util.*;
+class Main {
+    public static void main(String[] args) {
+      Scanner sc= new Scanner(System.in);
+        int n=sc. nextInt();
+        if((n/2)*2==n)     or if((n&1)==1)
+{
+            System.out.println("Even");
+        }
+        else{
+            System.out.println("Odd");
+        }
+    }
+} 
+output:
+12
+Even 
+
+3.nested if(https://kuick.io/j225m7)
+import java.util.*;
+class Main {
+    public static void main(String[] args) {
+      Scanner sc= new Scanner(System.in);
+        int a=sc.nextInt();
+        int b=sc.nextInt();
+        if(a % b==0)
+           {
+            System.out.println("Divisible");
+        int quotient=a/b;
+            System.out.println("Quotient:"+quotient);
+            if(quotient % 2==0)
+            {
+                System.out.println("Even Quotient");
+            }
+            else{
+                System.out.println("Odd Quotient");
+            }
+           }
+        else{
+            System.out.println("Not Divisible ");
+        }
+    }
+}
+output:
+20
+5
+Divisible
+Quotient:4
+Even Quotient
+
+5.nested if
+
+import java.util.*;
+class Main {
+    public static void main(String[] args) {
+      Scanner sc= new Scanner(System.in);
+        int a=sc.nextInt();
+        int b=sc.nextInt();
+        if(b!=0 && a % b==0)
+           {
+            System.out.println("Divisible");
+        int quotient=a/b;
+            System.out.println("Quotient:"+quotient);
+            if(quotient % 2==0)
+            {
+                System.out.println("Even Quotient");
+            }
+            else{
+                System.out.println("Odd Quotient");
+            }
+           }
+        else{
+            System.out.println("Not Divisible ");
+        }
+    }
+}
+ output:
+12
+0
+Not Divisible 
+
+6.else if:
+import java.util.*;
+class Main {
+    public static void main(String[] args) {
+      Scanner sc= new Scanner(System.in);
+        int amount=sc.nextInt();
+        double discount=0;
+        double finalamount;
+        if(amount>= 10000)
+        {
+            discount=amount*30/100;
+        }
+        else if(amount>= 5000)
+        {
+            discount=amount*20/100;
+        }
+        else if(amount>=1000)
+        {
+            discount=amount*10/100;
+        }
+        else
+        {
+            discount=0;
+        }
+        finalamount=amount-discount;
+        System.out.println("Discount:"+(int)discount);
+         System.out.println("FinalAmount:"+(int)finalamount);
+    }
+}
+output:
+5000
+Discount:1000
+FinalAmount:4000
+
+7.switch
+import java.util.*;
+class Main {
+    public static void main(String[] args) {
+      Scanner sc= new Scanner(System.in);
+        int n=2,sum=10;
+        switch(n){
+            case 13:
+                sum+=5;
+        case 2:
+             sum+=9;
+        case 24:
+                sum+=8;
+            default:
+                sum=sum-5;
+        }
+        System.out.println(sum);
+    }
+}
+output:
+22
+
+8.do while 
+import java.util.*;
+class Main {
+    public static void main(String[] args) {
+      Scanner sc= new Scanner(System.in);
+                                                       
+        int i=0;
+        while(i<8)
+            {
+                  do
+                    {
+                        i++;
+                        if(i==3)
+                            break;
+                        System.out.println(i);
+                    }while(i<5);
+        }
+    }
+}   
+output:
+1
+2
+4
+5
+6
+7
+8
+
+9.Happy number:
+import java.util.*;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        while(n>9)
+            {
+                int sum=0;
+                while(n>0)
+                    {
+                        sum=sum+(n%10)*(n%10);
+                        n=n/10;
+                    }
+                n=sum;
+                    }
+        if(n==1 || n==7)
+        {
+            System.out.println("Stable");
+        }
+        else
+        {
+            System.out.println("Not stable");
+        }
+    }
+}
+        
+output:
+21 
+not stable
+
+
+10.perfect square:
+
+import java.util.*;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int count=0;
+        for(int i=1;i*i<=n;i++)
+            {
+                System.out.println((i*i)+"");
+                count++;
+            }
+        System.out.println("/n"+count);
+    }
+}
+
+
